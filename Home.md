@@ -4,6 +4,10 @@ Aim of this project is to get machine learning , e.g. Tensorflow to play OXO (No
 
 The type of ML used in this problem will be Reinforcement Learning, specifically Q-Learning, a type of ML that can be applied to supervised learning. This is described in the references below.
 
+The OXO problem can be solved by a fairly simple, but slightly unwieldy, lookup table that will give a score for the available moves given and reward for that move. This is explained and demonstrated very well in this link:
+
+http://www.mscroggs.co.uk/menace/ 
+
 ## References
 https://medium.com/@carsten.friedrich/part-4-neural-network-q-learning-a-tic-tac-toe-player-that-learns-kind-of-2090ca4798d
 
