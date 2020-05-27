@@ -8,6 +8,8 @@ The type of ML used in this problem will be Reinforcement Learning, specifically
 https://medium.com/@carsten.friedrich/part-4-neural-network-q-learning-a-tic-tac-toe-player-that-learns-kind-of-2090ca4798d
 
 https://medium.com/emergent-future/simple-reinforcement-learning-with-tensorflow-part-0-q-learning-with-tables-and-neural-networks-d195264329d0
+
+https://gym.openai.com/docs/
 ## Summary
 * Create a win detection algorithm.
 * Get the state of current play - this will need to in a format that Tensorflow will understand.
