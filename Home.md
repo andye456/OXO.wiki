@@ -15,9 +15,12 @@ This checks for a win after every move.
 Returns the current grid
 Inserts a X or O into the grid
 Prints the grid (optional)
+
 **RunGame**
 This is the main game-loop, this will decide who's turn it is then call on the "player" to make a move passing them the current grid.
+
 **Bot**
 This is the algorithm that will decide where to place the piece.
+
 **Human**
 This offers the grid to the player and they input their move co-ordinates x,y
