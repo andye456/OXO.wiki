@@ -1,6 +1,9 @@
 # ML OXO
 ## Introduction
 Aim of this project is to get a machine learning technique, e.g. Tensorflow to play OXO (Noughts and Crosses)(Tic Tac Toe).
+## References
+https://medium.com/@carsten.friedrich/part-4-neural-network-q-learning-a-tic-tac-toe-player-that-learns-kind-of-2090ca4798d
+
 ## Summary
 * Create a win detection algorithm.
 * Get the state of current play
