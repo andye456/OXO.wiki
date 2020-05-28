@@ -36,7 +36,7 @@ Prints the grid (optional)
 **RunGame**
 This is the main game-loop, this will decide who's turn it is then call on the "player" to make a move passing them the current grid.
 
-**Bot (Agent)**
+**Agent**
 This is the algorithm that will decide where to place the piece. The agent will send an action then get an observation and reward.
 
 **Human**
