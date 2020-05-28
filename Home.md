@@ -10,14 +10,6 @@ http://www.mscroggs.co.uk/menace/
 
 This investigation will use a neural-network, this has the advantage that it should be a lot simpler to implement.
 
-The stages of this demo are as follows:
-
-1. Random selection from the Agent script
-2. Random selection of a Q-Learning type algorithm
-3. Q-Learning using a lookup table
-4. Q-Learning using a Neural network
-5. Expand the dimensions of the game.
-
 ## References
 https://www.learndatasci.com/tutorials/reinforcement-q-learning-scratch-python-openai-gym/
 
@@ -28,9 +20,16 @@ https://medium.com/emergent-future/simple-reinforcement-learning-with-tensorflow
 https://gym.openai.com/docs/
 ## Summary
 * Create a win detection algorithm.
-* Get the state of current play - this will need to in a format that Tensorflow will understand.
-* Use Q-Learning which is part of the Reinforced Learning family of algorithms
 * Human vs CPU, CPU vs CPU
+* Use Q-Learning which is part of the Reinforced Learning family of algorithms
+  - Get the state of current play - this will need to in a format that Tensorflow will understand.
+
+  1. Random selection from the Agent script
+  2. Random selection of a Q-Learning type algorithm
+  3. Q-Learning using a lookup table
+  4. Q-Learning using a Neural network
+  5. Expand the dimensions of the game.
+
 * Plot graph of success progress?
 * Consider only 3x3 initially, code written to make it expandable to nxn grid.
 ## Design
