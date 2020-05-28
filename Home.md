@@ -10,6 +10,14 @@ http://www.mscroggs.co.uk/menace/
 
 This investigation will use a neural-network, this has the advantage that it should be a lot simpler to implement.
 
+The stages of this demo are as follows:
+
+1. Random selection from the Agent script
+2. Random selection of a Q-Learning type algorithm
+3. Q-Learning using a lookup table
+4. Q-Learning using a Neural network
+5. Expand the dimensions of the game.
+
 ## References
 https://www.learndatasci.com/tutorials/reinforcement-q-learning-scratch-python-openai-gym/
 
