@@ -59,6 +59,9 @@ A move the places a XorO in a column or row or diagonal that neither blocks or m
 ### Negative move
 A move that results in the opponent winning.
 
-* look at the grid
-* score of move(s) reported at the end of each game.
-* score applied to each move as the game progresses.
+## Jupyter Notebook on AWS in a Docker image
+In my AWS run: 
+
+    sudo docker run -it -p 8888:8888 tensorflow/tensorflow:nightly-py3-jupyter
+
+This can be used to run the demo code and will be used to release a final demo of this technique.
