@@ -11,6 +11,8 @@ http://www.mscroggs.co.uk/menace/
 This investigation will use a neural-network, this has the advantage that it should be a lot simpler to implement.
 
 ## References
+https://www.learndatasci.com/tutorials/reinforcement-q-learning-scratch-python-openai-gym/
+
 https://medium.com/@carsten.friedrich/part-4-neural-network-q-learning-a-tic-tac-toe-player-that-learns-kind-of-2090ca4798d
 
 https://medium.com/emergent-future/simple-reinforcement-learning-with-tensorflow-part-0-q-learning-with-tables-and-neural-networks-d195264329d0
